@@ -17,7 +17,7 @@ body{font-family:'Work Sans',sans-serif;background:var(--chalk);color:var(--ink)
 h1,h2,h3{font-family:'Fraunces',serif}
 .nav{background:var(--ink);color:#fff;padding:14px 32px;display:flex;justify-content:space-between;align-items:center}
 .nav a{color:#fff;text-decoration:none;margin-left:24px}
-.hero{height:520px;background:url(images/hero.png) center/cover;display:flex;align-items:flex-end;padding:48px}
+.hero{height:520px;background:url(IMAGES/hero.png) center/cover;display:flex;align-items:flex-end;padding:48px}
 .hero h1{color:#fff;font-size:3.4rem;font-weight:900;max-width:640px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
 .sale{background:var(--mustard);padding:10px;text-align:center;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px;padding:48px 32px}
@@ -46,7 +46,7 @@ footer{background:var(--ink);color:#fff;padding:32px;text-align:center}
 // No lazy loading, no image sizes, scripts block rendering: the "before" baseline
 var products=[["Glazed Mug","mug",499],["Copper Kettle","kettle",2499],["Stoneware Bowl","bowl",699],["Table Lamp","lamp",1899],["Clay Planter","planter",799],["Serving Tray","tray",1299],["Ceramic Vase","vase",1599],["Wall Clock","clock",1399]];
 _.each(products,function(p){
-  $("#grid").append('<div class="card"><img src="images/'+p[1]+'.png" alt="'+p[0]+'"><div><h3>'+p[0]+'</h3><span class="price">₹'+p[2].toLocaleString("en-IN")+'</span><br><button class="add">Add to cart</button></div></div>');
+  $("#grid").append('<div class="card"><img src="IMAGES/'+p[1]+'.png" alt="'+p[0]+'"><div><h3>'+p[0]+'</h3><span class="price">₹'+p[2].toLocaleString("en-IN")+'</span><br><button class="add">Add to cart</button></div></div>');
 });
 var n=0;$(document).on("click",".add",function(){$("#count").text(++n)});
 $("#year").text(moment().format("YYYY"));
